@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIFF Festival</title>
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=IM+FELL+French+Canon+SC&family=Nanum+Gothic&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/styleres.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</head>
+
+<body>
+
+  <header>
+  
+    <div class="inner1">
+      <div class="top">
+        <div class="lang">
+          <div class="lang-toggle-wrap">
+            <img id="langToggleBtn" class="lang-btn" src="images/ko.png" alt="언어 전환">
+            <img class="lang-bg" src="images/lang-bg.png" alt="배경">
+          </div>
+        </div>
+        <h1><a class="logo" href="#"><img src="images/logo.png" alt=""></a></h1>
+        <div class="sns">
+          <a href="http://facebook.com/daegu.film.festival/"><img src="images/facebook.png" alt=""></a>
+          <a href="https://www.youtube.com/user/diff11th"><img src="images/youtube.png" alt=""></a>
+          <a href="http://instagram.com/diff.kr"><img src="images/insta.png" alt=""></a>
+        </div>
+      </div>
+      <nav class="btm">
+        <ul class="textmenu">
+          <li><a href="#" data-ko="개요" data-en="About">개요</a>
+            <ul>
+              <li><a href="#" data-ko="영화제소개" data-en="About the Festival">영화제소개</a></li>
+              <li><a href="#" data-ko="공식포스터" data-en="Official Poster">공식포스터</a></li>
+              <li><a href="#" data-ko="공식트레일러" data-en="Official Trailer">공식트레일러</a></li>
+              <li><a href="#" data-ko="공식주제곡" data-en="Official Theme Song">공식주제곡</a></li>
+              <li><a href="#" data-ko="심사 및 시상" data-en="Jury & Awards">심사 및 시상</a></li>
+              <li><a href="#" data-ko="역대 영화제" data-en="Previous Festivals">역대 영화제</a></li>
+            </ul>
+          </li>
+          <li><a href="#" data-ko="예매 및 시간표" data-en="Ticket & Schedule">예매 및 시간표</a>
+            <ul>
+              <li><a href="#" data-ko="상영시간" data-en="Screening Schedule">상영시간</a></li>
+              <li><a href="#" data-ko="예매안내" data-en="Ticket Guide">예매안내</a></li>
+            </ul>
+          </li>
+          <li><a href="#" data-ko="프로그램" data-en="Program">프로그램</a>
+            <ul>
+              <li><a href="#" data-ko="개막자" data-en="Opening Film">개막자</a></li>
+              <li><a href="#" data-ko="경쟁부문" data-en="Competition">경쟁부문</a></li>
+              <li><a href="#" data-ko="초청부문" data-en="Invitation Section">초청부문</a></li>
+            </ul>
+          </li>
+          <li><a href="#" data-ko="애플피칭" data-en="Apple Pitch">애플피칭</a>
+            <ul>
+              <li><a href="#" data-ko="애플피칭공모" data-en="Pitch Submission">애플피칭공모</a></li>
+              <li><a href="#" data-ko="역대지원작" data-en="Past Selections">역대지원작</a></li>
+            </ul>
+          </li>
+          <li><a href="#" data-ko="부대행사" data-en="Side Events">부대행사</a>
+            <ul>
+              <li><a href="#" data-ko="씨네토크" data-en="CineTalk">씨네토크</a></li>
+              <li><a href="#" data-ko="야외 상영" data-en="Outdoor Screening">야외 상영</a></li>
+              <li><a href="#" data-ko="제작 워크숍" data-en="Production Workshop">제작 워크숍</a></li>
+              <li><a href="#" data-ko="GUEST PARTY" data-en="Guest Party">GUEST PARTY</a></li>
+            </ul>
+          </li>
+          <li><a href="#" data-ko="커뮤니티" data-en="Community">커뮤니티</a>
+            <ul>
+              <li><a href="#" data-ko="데일리" data-en="Daily">데일리</a></li>
+              <li><a href="#" data-ko="갤러리" data-en="Gallery">갤러리</a></li>
+              <li><a href="#" data-ko="관객 리뷰단" data-en="Audience Review Group">관객 리뷰단</a></li>
+              <li><a href="#" data-ko="1:1 문의" data-en="1:1 Inquiry">1:1 문의</a></li>
+            </ul>
+          </li>
+        </ul>
+        <div class="menu-toggle" id="menuToggleBtn">
+          <img class="menu-toggle exception" src="images/fullmenu.png" alt="메뉴 열기">
+        </div>
+        <div id="fullMenu">
+          <div class="menu-wrapper">
+            <div class="menu1-box">
+              <h3 data-ko="개요" data-en="ABOUT">개요</h3>
+              <ul class="tag">
+                <li data-ko="영화제소개 " data-en="Festival Introduction">영화제 소개</li>
+                <li data-ko="공식 포스터" data-en="Official Poster">공식 포스터</li>
+                <li data-ko="공식 트레일러" data-en="Official Trailer">공식 트레일러</li>
+                <li data-ko="공식 주제곡" data-en="Official Theme Song">공식 주제곡</li>
+                <li data-ko="심사 및 시상" data-en="Jury & Awards">심사 및 시상</li>
+                <li data-ko="역대 영화제" data-en="Past Festivals">역대 영화제</li>
+              </ul>
+            </div>
+            <div class="fullmenuflex1">
+              <div class="menu2-box">
+                <h3 data-ko="예매 및 시간표" data-en="Tickets & Schedule">예매 및 시간표</h3>
+                <ul>
+                  <li data-ko="상영시간" data-en="Screening Schedule">상영시간</li>
+                  <li data-ko="예매 안내" data-en="Ticket Information">예매 안내</li>
+                </ul>
+              </div>
+              <div class="fullmenuflex1-2">
+                <div class="menu3-box">
+                  <h3 data-ko="프로그램" data-en="Program">프로그램</h3>
+                  <ul>
+                    <li data-ko="개막작" data-en="Opening Film">개막작</li>
+                    <li data-ko="경쟁부문" data-en="Competition">경쟁부문</li>
+                    <li data-ko="초청부문" data-en="Guest Program">초청부문</li>
+                  </ul>
+                </div>
+                <div class="menu4-box">
+                  <h3 data-ko="애플피칭" data-en="Apple Pitching">애플피칭</h3>
+                  <ul>
+                    <li data-ko="공지사항" data-en="Notice">공지사항</li>
+                    <li data-ko="역대 지원작" data-en="Past Submissions">역대 지원작</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="fullmenuflex2">
+              <div class="menu5-box">
+                <h3 data-ko="부대행사" data-en="Guest Events">부대행사</h3>
+                <ul>
+                  <li data-ko="씨네토크" data-en="Cine Talk">씨네토크</li>
+                  <li data-ko="poster2024" data-en="poster2024">poster2024</li>
+                  <li data-ko="제작워크숍" data-en="Production Workshop">제작워크숍</li>
+                  <li data-ko="야외상영 " data-en="Outdoor Screening">야외상영</li>
+                  <li data-ko="guste party" data-en="guste party">guste party</li>
+                </ul>
+              </div>
+              <div class="menu6-box">
+                <h3 data-ko="커뮤니티" data-en="Community">커뮤니티</h3>
+                <ul>
+                  <li data-ko="데일리" data-en="Daily">데일리</li>
+                  <li data-ko="갤러리" data-en="Gallery">갤러리</li>
+                  <li data-ko="관객 리뷰단" data-en="Audience Reviewers">관객 리뷰단</li>
+                  <li data-ko="1대 1문의" data-en="Contact Us">1대 1문의</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <div id="mobileMenu">
+      <ul class="mobile-menu-list">
+        <li><a href="#" data-ko="개요" data-en="About">개요</a>
+          <ul>
+            <li><a href="#" data-ko="영화제소개" data-en="About the Festival">영화제소개</a></li>
+            <li><a href="#" data-ko="공식포스터" data-en="Official Poster">공식포스터</a></li>
+            <li><a href="#" data-ko="공식트레일러" data-en="Official Trailer">공식트레일러</a></li>
+            <li><a href="#" data-ko="공식주제곡" data-en="Official Theme Song">공식주제곡</a></li>
+            <li><a href="#" data-ko="심사 및 시상" data-en="Jury & Awards">심사 및 시상</a></li>
+            <li><a href="#" data-ko="역대 영화제" data-en="Previous Festivals">역대 영화제</a></li>
+          </ul>
+        </li>
+        <li><a href="#" data-ko="예매 및 시간표" data-en="Ticket & Schedule">예매 및 시간표</a>
+          <ul>
+            <li><a href="#" data-ko="상영시간" data-en="Screening Schedule">상영시간</a></li>
+            <li><a href="#" data-ko="예매안내" data-en="Ticket Guide">예매안내</a></li>
+          </ul>
+        </li>
+        <li><a href="#" data-ko="프로그램" data-en="Program">프로그램</a>
+          <ul>
+            <li><a href="#" data-ko="개막자" data-en="Opening Film">개막자</a></li>
+            <li><a href="#" data-ko="경쟁부문" data-en="Competition">경쟁부문</a></li>
+            <li><a href="#" data-ko="초청부문" data-en="Invitation Section">초청부문</a></li>
+          </ul>
+        </li>
+        <li><a href="#" data-ko="애플피칭" data-en="Apple Pitch">애플피칭</a>
+          <ul>
+            <li><a href="#" data-ko="애플피칭공모" data-en="Pitch Submission">애플피칭공모</a></li>
+            <li><a href="#" data-ko="역대지원작" data-en="Past Selections">역대지원작</a></li>
+          </ul>
+        </li>
+        <li><a href="#" data-ko="부대행사" data-en="Side Events">부대행사</a>
+          <ul>
+            <li><a href="#" data-ko="씨네토크" data-en="CineTalk">씨네토크</a></li>
+            <li><a href="#" data-ko="야외 상영" data-en="Outdoor Screening">야외 상영</a></li>
+            <li><a href="#" data-ko="제작 워크숍" data-en="Production Workshop">제작 워크숍</a></li>
+            <li><a href="#" data-ko="GUEST PARTY" data-en="Guest Party">GUEST PARTY</a></li>
+          </ul>
+        </li>
+        <li><a href="#" data-ko="커뮤니티" data-en="Community">커뮤니티</a>
+          <ul>
+            <li><a href="#" data-ko="데일리" data-en="Daily">데일리</a></li>
+            <li><a href="#" data-ko="갤러리" data-en="Gallery">갤러리</a></li>
+            <li><a href="#" data-ko="관객 리뷰단" data-en="Audience Review Group">관객 리뷰단</a></li>
+            <li><a href="#" data-ko="1:1 문의" data-en="1:1 Inquiry">1:1 문의</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  
+    <!-- 425px 이하에서 보이는 토글 버튼 -->
+    <button id="tinyMenuToggleBtn">
+      <img class="exception" src="images/fullmenu.png" alt="메뉴 열기">
+    </button>
+  
+    <!-- 타이니 메뉴 -->
+    <div id="tinyMenu">
+      <ul class="tiny-menu-grid">
+        <li><a href="#">개요</a></li>
+        <li><a href="#">예매 및 시간표</a></li>
+        <li><a href="#">프로그램</a></li>
+        <li><a href="#">애플피칭</a></li>
+        <li><a href="#">부대행사</a></li>
+        <li><a href="#">커뮤니티</a></li>
+      </ul>
+    </div>
+  </header>
+    
+    <main>
+      <section class="top-page">
+        <div class="top-text">
+          <div>
+            <h1>CLOSING FILM</h1>
+            <p class="titlemini">25th DAEGU INDEPENDENT SHORT FILM FESTIVAL</p>
+          </div>
+          <p class=titledate>2024. 08.21 ~ 08.26</p>
+        </div>
+      </section>
+
+    <div class="inner3">
+      <div class="midsection">
+        <section class="info">
+          
+          <video class="mainvideo" src="images/diffmainvideo.mp4" controls autoplay muted playsinline width="100%"></video>
+
+          <div class="notice-text">
+            <h2 data-ko="공지사항" data-en="Notice">공지사항</h2>
+            <hr>
+            <p data-ko="제 26회  대구단편영화제 경쟁부문 선정작 발표" data-en="Announcement of the Official Selections for the 26th....">제
+              26회 대구단편영화제 경쟁부문 선정작 발표</p>
+            <hr>
+            <p data-ko="단편영화 < 바운더리 > 관련 공식입장 및 사과문 공지" data-en="Official Statement and Apology Regarding the Short.....">
+              단편영화 < 바운더리> 관련 공식입장 및 사과문 공지</p>
+            <hr>
+            <p data-ko="제 26회 대구단편영화제 출품공모 안내" data-en="Call for Entries for the 26th Daegu Short Film Festival....">제
+              26회 대구단편영화제 출품공모 안내</p>
+            <hr>
+            <p data-ko="[ 입장문 ] 2025년 03월 12일자 TBC 8 뉴스 보도에 대한 입장"
+              data-en="[Statement] Response to the March 12, 2025 TBC 8 News....">[ 입장문 ] 2025년 03월 12일자 TBC 8 뉴스 보도에 대한
+              입장</p>
+            <hr>
+            <p data-ko="[ 지역영상네트워크 공동성명 ]  영화진흥공동 위원의는 지역 독립 영화..."
+              data-en="[Joint Statement from the Regional Film Network] The Korea Film...">[ 지역영상네트워크 공동성명 ] 영화진흥공동 위원의는
+              지역 독립 영화...</p>
+            <hr>
+          </div>
+        </section>
+        <section class="gv-img">
+          <img src="images/gvgif.gif" alt="">
+        </section>
+      </div>
+    </div>
+    <h2 class="cplineup">COMPETITION LINEUP</h2>
+    <div class="lineup">
+      <div class="swiper Competition">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><a href="#"><img src="images/Competition1.jpg" alt=""></a></div>
+          <div class="swiper-slide"><a href="#"><img src="images/Competition2.png" alt=""></a></div>
+          <div class="swiper-slide center"><a href="#"><img src="images/Competition3.png" alt=""></a>
+          </div>
+          <div class="swiper-slide"><a href="#"><img src="images/Competition4.png" alt=""></a></div>
+          <div class="swiper-slide"><a href="#"><img src="images/Competition5.png" alt=""></a></div>
+          <div class="swiper-slide"><a href="#"><img src="images/Competition6.jpg" alt=""></a></div>
+          <div class="swiper-slide"><a href="#"><img src="images/Competition7.png" alt=""></a></div>
+          <div class="swiper-slide"><a href="#"><img src="images/Competition8.png" alt=""></a></div>
+        </div>
+      </div>
+
+      <script>
+
+        function scaleActiveSlide(swiper) {
+          swiper.slides.forEach(slide => {
+            slide.style.transform = "scale(0.85)";
+            slide.style.transition = "transform 0.5s";
+            slide.style.zIndex = "1";
+          });
+
+          const activeSlide = swiper.slides[swiper.activeIndex];
+          if (activeSlide) {
+            activeSlide.style.transform = "scale(1.2)";
+            activeSlide.style.zIndex = "10";
+          }
+        }
+
+
+        const swiper = new Swiper(".Competition", {
+          slidesPerView: "auto",
+          centeredSlides: true,
+          grabCursor: true,
+          spaceBetween: 5,
+          loop: true,
+          speed: 600,
+          autoplay: {
+            delay: 2500,
+            disableOnInteraction: false,
+          },
+          on: {
+            init: function () {
+              scaleActiveSlide(this);
+            },
+            slideChangeTransitionStart: function () {
+              scaleActiveSlide(this);
+            },
+          },
+          breakpoints: {
+            0: {
+              slidesPerView: 3,
+              centeredSlides: true,
+              spaceBetween: 10,
+            },
+            766: {
+              slidesPerView: "auto",
+              centeredSlides: true,
+              spaceBetween: 5,
+            },
+          },
+        });
+      </script>
+    </div>
+
+    <h2 class="movieposter">MOVIE POSTER</h2>
+    <div class="swiper2">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="images/poster1.jpg" alt="슬라이드1"></div>
+        <div class="swiper-slide"><img src="images/poster2.jpg" alt="슬라이드2"></div>
+        <div class="swiper-slide"><img src="images/poster3.jpg" alt="슬라이드3"></div>
+        <div class="swiper-slide"><img src="images/poster4.jpg" alt="슬라이드4"></div>
+        <div class="swiper-slide"><img src="images/poster5.jpg" alt="슬라이드5"></div>
+        <div class="swiper-slide"><img src="images/poster6.jpg" alt="슬라이드6"></div>
+        <div class="swiper-slide"><img src="images/poster7.jpg" alt="슬라이드7"></div>
+        <div class="swiper-slide"><img src="images/poster8.jpg" alt="슬라이드8"></div>
+        <div class="swiper-slide"><img src="images/poster9.jpg" alt="슬라이드9"></div>
+      </div>
+    </div>
+
+    <script>
+      var swiper2 = new Swiper(".swiper2", {
+        slidesPerView: 3,
+        spaceBetween: 30,
+        loop: true,
+        speed: 500,
+        autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+          pauseOnMouseEnter: true,
+          reverseDirection: true
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev"
+        },
+        breakpoints: {
+            17000: {
+            slidesPerView: 6
+          },
+           1380: {
+            slidesPerView: 5.5
+          },
+          1200: {
+            slidesPerView: 5
+          },
+           1100: {
+            slidesPerView: 4.5
+          },
+           1000: {
+            slidesPerView: 4.0
+          },
+          860: {
+            slidesPerView: 3.5
+          },
+          768: {
+            slidesPerView: 3
+          },
+          610: {
+            slidesPerView: 2.6
+          },
+          550: {
+            slidesPerView: 2.3
+          },
+          425: {
+            slidesPerView: 2.0
+          },
+          375: {
+            slidesPerView: 1.8
+          }
+        }
+      });
+    </script>
+    <section class="diffposter">
+      <img class="ddd" src="images/slid.png" alt="슬레이트">
+      <p class="diffpp" data-ko="디지털 공간에서도 DIFF를 느낄 수 있도록" data-en="you can experienceeven in the digital space"><b>디지털
+          공간에서도 <span>DIFF</span>를<br>느낄 수 있도록</b></p>
+      <p class="diffp">25th DAEGU INDEPENDENT SHORT FILM FESTIVAL</p>
+    </section>
+  </main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-left">
+      <div class="logo"><img src="images/logo.png" alt="logo"></div>
+      <div class="gg">
+        <p>DIFF 대구단편영화제 Daegu Independent Short Film Festival</p>
+        <p>(42661) 대구광역시 달서구 달구벌대로 1862 삼익신협 별관 3층<br>ⓣ 053-629-4424 ⓔ diff.daegu.official@gmail.com</p>
+      </div>
+    </div>
+    <div class="footer-right">
+      <div class="menubutton">
+        <button>ABOUT</button>
+        <button>STORY</button>
+        <button>REVIEW</button>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+
+</html>
